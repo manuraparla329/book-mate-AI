@@ -1,0 +1,6 @@
+{
+  "name": "BookMate AI",
+  "description": "Smart university library assistant with live availability checks, similar-book recommendations, Smart Book Finder, and backend-enforced reservation confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

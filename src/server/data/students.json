@@ -1,0 +1,42 @@
+[
+  {
+    "student_id": "STU1001",
+    "full_name": "Aarav Mehta",
+    "email": "aarav.mehta@university.edu",
+    "department": "Computer Science",
+    "year": "Junior (Year 3)",
+    "demo_password": "library2026"
+  },
+  {
+    "student_id": "STU1002",
+    "full_name": "Elena Rostova",
+    "email": "elena.rostova@university.edu",
+    "department": "Data Science",
+    "year": "Sophomore (Year 2)",
+    "demo_password": "library2026"
+  },
+  {
+    "student_id": "STU1003",
+    "full_name": "David Okafor",
+    "email": "david.okafor@university.edu",
+    "department": "Electrical Engineering",
+    "year": "Senior (Year 4)",
+    "demo_password": "library2026"
+  },
+  {
+    "student_id": "STU1004",
+    "full_name": "Maya Lin",
+    "email": "maya.lin@university.edu",
+    "department": "Applied Mathematics",
+    "year": "Freshman (Year 1)",
+    "demo_password": "library2026"
+  },
+  {
+    "student_id": "STU1005",
+    "full_name": "Sofia Alvarez",
+    "email": "sofia.alvarez@university.edu",
+    "department": "Artificial Intelligence",
+    "year": "Graduate",
+    "demo_password": "library2026"
+  }
+]
